@@ -226,7 +226,7 @@ p,dt,dd,.lead{line-break:strict;text-wrap:pretty}
 .showcase-title{display:flex;align-items:center;gap:14px;font-size:28px;font-weight:900;letter-spacing:0.02em}
 .showcase-title::before{content:'';flex:none;width:6px;height:1.1em;background:var(--accent);border-radius:3px}
 .feat-cat{min-height:100vh;display:flex;flex-direction:column;justify-content:center}
-.feat-cat+.feat-cat{margin-top:0}
+.feat-cat+.feat-cat{margin-top:120px}
 .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:64px 48px;margin-top:44px}
 .feat-card{text-align:center}
 .feat-card h3{font-size:21px;font-weight:900;color:var(--accent);margin-bottom:16px}
@@ -592,6 +592,11 @@ html[lang="zh"] .feat-card h3,html[lang="zh"] .feat-card p,html[lang="zh-tw"] .f
   <div class="feat-cat">
     <h2 class="showcase-title i18n" data-ja="画像・メディア" data-en="Images & Media" data-zh="图像与媒体" data-zh-tw="圖像與媒體" data-ko="이미지·미디어" data-es="Imágenes y multimedia" data-pt-br="Imagens e mídia" data-de="Bilder & Medien" data-fr="Images et médias" data-ru="Изображения и медиа" data-uk="Зображення та медіа">画像・メディア</h2>
     <div class="feat-grid">
+      <div class="feat-card">
+        <h3 class="i18n" data-ja="画像のタイトルとキャプション" data-en="Image Title and Caption" data-zh="图片标题和说明文字" data-zh-tw="圖片標題與說明文字" data-ko="이미지 제목과 캡션" data-es="Título y pie de imagen" data-pt-br="Título e legenda da imagem" data-de="Bildtitel und Bildunterschrift" data-fr="Titre et légende des images" data-ru="Заголовок и подпись к изображению" data-uk="Заголовок і підпис до зображення">画像のタイトルとキャプション</h3>
+        <div class="shot"><video src="images/WEBM/image-caption.webm" loop muted playsinline preload="none"></video></div>
+        <p class="i18n" data-ja="画像の上にタイトル、下にキャプションを付けられます。" data-en="Add a title above and a caption below any image." data-zh="可以在图片上方添加标题、下方添加说明文字。" data-zh-tw="可以在圖片上方加入標題、下方加入說明文字。" data-ko="이미지 위에 제목을, 아래에 캡션을 붙일 수 있습니다." data-es="Añade un título encima de la imagen y un pie debajo." data-pt-br="Coloque um título acima da imagem e uma legenda abaixo dela." data-de="Setze einen Titel über das Bild und eine Bildunterschrift darunter." data-fr="Ajoutez un titre au-dessus d'une image et une légende en dessous." data-ru="Добавляйте заголовок над изображением и подпись под ним." data-uk="Додавайте заголовок над зображенням і підпис під ним.">画像の上にタイトル、下にキャプションを付けられます。</p>
+      </div>
       <div class="feat-card">
         <h3 class="i18n" data-ja="素材ウィンドウ" data-en="Asset Window" data-zh="素材窗口" data-zh-tw="素材視窗" data-ko="소재 창" data-es="Ventana de recursos" data-pt-br="Janela de recursos" data-de="Material-Fenster" data-fr="Fenêtre de ressources" data-ru="Окно ресурсов" data-uk="Вікно ресурсів">素材ウィンドウ</h3>
         <div class="shot"><video src="images/WEBM/material-window.webm" loop muted playsinline preload="none"></video></div>
